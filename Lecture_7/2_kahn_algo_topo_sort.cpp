@@ -57,11 +57,13 @@ int main() {
         add_edge(src, dest, 0);
     }
 
+    topoBFS();
+
     if(ans.size()==n){
         cout<<"it's a DAG, there is no cycle in this graph"<<endl;
     }
     else{
-        cout<<"it's a DAG, cycle has been detected here"<<endl;
+        cout<<"it's not a DAG, cycle has been detected here"<<endl;
     }
 
 
